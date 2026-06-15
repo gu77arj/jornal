@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOÃO RAMACIOTTI - Jornal</title>
+    <style>
+        /* Configurações Gerais do Jornal */
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #dcd6cd; /* Cor de fundo da tela (simula uma mesa) */
+            color: #222222; /* Preto suave para melhor leitura impresso */
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #fbf9f4; /* Cor de papel jornal clássico */
+            border: 1px solid #d1c7bd;
+            padding: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+        /* Cabeçalho Principal */
+        header {
+            text-align: center;
+            border-bottom: 5px double #111111; /* Linha dupla tradicional preta */
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        header h1 {
+            font-size: 56px;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #111111;
+            background-color: transparent;
+            padding: 10px;
+            display: inline-block;
+            width: 100%;
+            box-sizing: border-box;
+            font-weight: 900;
+        }
+        .sub-header {
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid #111111;
+            border-bottom: 1px solid #111111; /* Linhas delimitadoras de dados da edição */
+            padding: 5px 0;
+            margin-top: 10px;
+            font-style: italic;
+            color: #333333;
+            font-weight: bold;
+        }
+        /* Destaque Principal (Largura Total) */
+        .manchete-principal {
+            text-align: center;
+            border-bottom: 1px solid #111111;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        .manchete-principal h2 {
+            font-size: 38px;
+            margin: 0 0 12px 0;
+            color: #111111; /* Título principal em destaque escuro */
+            font-weight: bold;
+            line-height: 1.1;
+        }
+        .manchete-principal p {
+            font-size: 18px;
+            line-height: 1.5;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #333333;
+        }
+        /* Layout de Colunas Estilo Jornal */
+        .colunas-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        article {
+            border-right: 1px solid #e0dcd5; /* Linha divisória suave entre colunas */
+            padding-right: 15px;
+        }
+        article:last-child {
+            border-right: none;
+            padding-right: 0;
+        }
+        article h3 {
+            font-size: 20px;
+            margin-top: 0;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #800000; /* Vermelho bordô clássico editorial */
+            padding-bottom: 3px;
+            color: #800000;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        article p {
+            font-size: 14px;
+            line-height: 1.6;
+            text-align: justify;
+            color: #2b2b2b;
+            text-indent: 15px; /* Recuo típico de início de parágrafo impresso */
+            margin: 0;
+        }
+        /* Responsividade para Celular */
+        @media (max-width: 768px) {
+            .colunas-container {
+                grid-template-columns: 1fr;
+            }
+            article {
+                border-right: none;
+                border-bottom: 1px solid #e0dcd5;
+                padding-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+ 
+    <div class="container">
+        <!-- CABEÇALHO DO JORNAL -->
+        <header>
+            <h1>JOÃO RAMACIOTTI</h1>
+            <div class="sub-header">
+                <span>Edição Nº 01</span>
+                <span>28 de Maio de 2026</span>
+                <span>Gratuito</span>
+            </div>
+        </header>
+ 
+        <!-- MANCHETE PRINCIPAL -->
+        <section class="manchete-principal">
+            <h2>Grande Inauguração do Novo Aplicativo Escolar!</h2>
+            <p>Alunos e professores agora contam com uma plataforma integrada para checar notas, recados e eventos em tempo real. A novidade promete modernizar a comunicação interna da instituição neste semestre.</p>
+        </section>
+ 
+        <!-- SESSÃO DE NOTÍCIAS EM COLUNAS -->
+        <main class="colunas-container">
+            <article>
+                <h3>Esportes</h3>
+                <p>O campeonato interno de futebol começou nesta semana com recorde de inscrições. O time do 3º ano do Ensino Médio lidera a tabela após uma vitória expressiva por 4 a 1 no jogo de abertura contra o 1º ano.</p>
+            </article>
+ 
+            <article>
+                <h3>Tecnologia</h3>
+                <p>A feira de ciências deste ano terá como foco principal projetos desenvolvidos com inteligência artificial e robótica sustentável. Os grupos têm até o fim do mês para submeter os resumos dos projetos.</p>
+            </article>
+ 
+            <article>
+                <h3>Cultura</h3>
+                <p>O clube de teatro da escola anunciou que os ensaios para a peça de fim de ano começam na próxima segunda-feira. O texto escolhido é uma adaptação moderna de uma famosa obra da literatura brasileira.</p>
+            </article>
+        </main>
+    </div>
+ 
+</body>
+</html>
+ 
